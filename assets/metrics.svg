@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="Proof metrics">
+  <defs><style>
+    .num{font:800 44px 'Segoe UI',Arial,sans-serif;fill:#2ee6a8;text-anchor:middle}
+    .lab{font:500 17px 'Segoe UI',Arial,sans-serif;fill:#c7d8d0;text-anchor:middle}
+    .card{fill:#0d151c;stroke:#1e3a34;stroke-width:1.5}
+  </style></defs>
+  <g>
+    <rect class="card" x="8" y="8" width="282" height="154" rx="18"/>
+    <text class="num" x="149" y="78">98%</text><text class="lab" x="149" y="112">runtime cut</text><text class="lab" x="149" y="136">60+ hours to 1 hour</text>
+    <rect class="card" x="308" y="8" width="282" height="154" rx="18"/>
+    <text class="num" x="449" y="78">90%</text><text class="lab" x="449" y="112">manual BI assessment</text><text class="lab" x="449" y="136">effort removed</text>
+    <rect class="card" x="608" y="8" width="282" height="154" rx="18"/>
+    <text class="num" x="749" y="78">10,000+</text><text class="lab" x="749" y="112">enterprise artifacts</text><text class="lab" x="749" y="136">processed in pipelines</text>
+    <rect class="card" x="908" y="8" width="282" height="154" rx="18"/>
+    <text class="num" x="1049" y="78">4+</text><text class="lab" x="1049" y="112">enterprise clients</text><text class="lab" x="1049" y="136">supported, incl. BFSI</text>
+  </g>
+</svg>
